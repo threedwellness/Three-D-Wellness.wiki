@@ -1,0 +1,1 @@
+Thinking of a diet plan to reach your **[HCG Diet Atlanta](http://threedwellness.com/services-functional-medicine-practice-roswell-georgia/)** goals? Let us help you with HCG Diet. Three D Wellness is a full-service functional medicine practice of dedicated, experienced practitioners in Atlanta who believe in working with patients to maintain and improve their overall health.
